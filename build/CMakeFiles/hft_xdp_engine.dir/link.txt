@@ -1,2 +1,0 @@
-/usr/bin/ar qc libhft_xdp_engine.a CMakeFiles/hft_xdp_engine.dir/src/umem_manager.cpp.o CMakeFiles/hft_xdp_engine.dir/src/XdpBypassEngine.cpp.o CMakeFiles/hft_xdp_engine.dir/src/io_uring_loop.cpp.o
-/usr/bin/ranlib libhft_xdp_engine.a

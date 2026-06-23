@@ -1,1 +1,0 @@
-/usr/bin/c++  -Wall -Wextra -O3 -march=native -flto CMakeFiles/pipeline_benchmark.dir/src/pipeline_benchmark.cpp.o -o bin/pipeline_benchmark  -Wl,-rpath,/mnt/c/msys64/ucrt64/bin /mnt/c/msys64/ucrt64/bin/libbenchmark_main.dll libhft_xdp_engine.a /mnt/c/msys64/ucrt64/bin/libbenchmark.dll -lbpf -lxdp -luring -lpthread 

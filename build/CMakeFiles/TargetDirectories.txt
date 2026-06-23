@@ -1,5 +1,0 @@
-/mnt/c/Astraea-Net/build/CMakeFiles/ebpf_prog.dir
-/mnt/c/Astraea-Net/build/CMakeFiles/hft_xdp_engine.dir
-/mnt/c/Astraea-Net/build/CMakeFiles/pipeline_benchmark.dir
-/mnt/c/Astraea-Net/build/CMakeFiles/edit_cache.dir
-/mnt/c/Astraea-Net/build/CMakeFiles/rebuild_cache.dir
