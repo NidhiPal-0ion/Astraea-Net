@@ -1,4 +1,4 @@
-# NASDAQ ITCH 5.0 Low-Latency Kernel Bypass Engine
+# Astraea-Net Low-Latency Kernel Bypass Engine
 
 This repository represents an end-to-end HFT architecture, designed for extreme determinism and throughput utilizing modern C++23. It completely bypasses the standard Linux networking stack using an eBPF/AF_XDP bridge and feeds hardware packets asynchronously directly into a zero-copy parser.
 
